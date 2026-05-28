@@ -1,0 +1,11 @@
+*.iml
+target/*
+.idea/*
+/.idea/
+/target/
+._.gitignore
+src/main/._.DS_Store
+src/main/java/com/._.DS_Store
+src/main/resources/._.DS_Store
+src/main/resources/images/._.DS_Store
+src/main/resources/images/._elitesoft-logo-clear6.png

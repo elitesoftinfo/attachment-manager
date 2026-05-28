@@ -1,0 +1,76 @@
+{namespace EliteSoft.Confluence.AttachmentManager.Templates}
+
+/**
+* Render delete page version dialog
+*/
+{template .attachmentManagerDialog}
+
+    <!-- Render the dialog -->
+    <section role="dialog" id="elitesoft-attachment-manager-dialog" class="aui-layer aui-dialog2 aui-dialog2-small"
+             aria-hidden="true">
+        <!-- Dialog header -->
+        <header class="aui-dialog2-header">
+            <h2 class="aui-dialog2-header-main">Delete Attachments</h2>
+        </header>
+        <!-- Main dialog content -->
+        <div class="aui-dialog2-content">
+
+            <div id="attachments-loading" style="display: none;">
+                <span class="loading-icon"></span>
+
+            </div>
+
+            <div id="total-attachments">
+
+            </div>
+
+            <div class="message">
+                Are you sure you want to delete all attachments from this page?
+            </div>
+
+        </div>
+        <!-- Dialog footer -->
+        <footer class="aui-dialog2-footer">
+            <!-- Actions to render on the right of the footer -->
+            <div class="aui-dialog2-footer-actions">
+                <button id="attachment-confirmation-delete-button" class="aui-button aui-button-primary">Yes</button>
+                <button id="attachment-confirmation-close-button" class="aui-button aui-button-link">No</button>
+            </div>
+
+        </footer>
+    </section>
+
+{/template}
+
+/**
+* Render delete page version dialog
+*/
+{template .pageUtilityConfirmationDialog}
+
+    <!-- Render the dialog -->
+    <section role="dialog" id="page-version-confirmation-dialog" class="aui-layer aui-dialog2 aui-dialog2-small"
+             aria-hidden="true">
+        <!-- Dialog header -->
+        <header class="aui-dialog2-header">
+            <h2 class="aui-dialog2-header-main">{getText('page.utility.plugin.dialog.page.version.confirmation.header.label')}</h2>
+        </header>
+        <!-- Main dialog content -->
+        <div class="aui-dialog2-content">
+
+            <div class="message">
+                {getText('page.utility.plugin.dialog.page.version.confirmation.message')}
+            </div>
+
+        </div>
+        <!-- Dialog footer -->
+        <footer class="aui-dialog2-footer">
+            <!-- Actions to render on the right of the footer -->
+            <div class="aui-dialog2-footer-actions">
+                <button id="page-version-confirmation-delete-button" class="aui-button aui-button-primary">{getText('page.utility.plugin.dialog.page.version.confirmation.button.delete.label')}</button>
+                <button id="page-version-confirmation-close-button" class="aui-button aui-button-link">{getText('page.utility.plugin.dialog.page.version.confirmation.button.close.label')}</button>
+            </div>
+
+        </footer>
+    </section>
+
+{/template}
